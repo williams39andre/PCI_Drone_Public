@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific - large files
+keys/
+*.key
+.env*
+video_upload/
+pci_analysis_report.pdf
+
+# Large image/video files but keep structure
+dataset/images/*
+!dataset/images/.gitkeep
+dataset/masks/*
+!dataset/masks/.gitkeep
+frames/*
+!frames/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Large media files
+*.mp4
+*.MP4
+*.mov
+*.avi
+*.mkv
+
+# Keep sample CSV files but ignore large data files
+data/csv_files/*.csv
+!data/csv_files/pci_export.csv
+!data/csv_files/single_image_pci_export.csv
